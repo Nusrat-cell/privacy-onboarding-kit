@@ -1,0 +1,7 @@
+id,kind,received,status,complex,extension_notified
+R01,access,2026-10-20,in_progress,no,no
+R02,erasure,2026-11-10,identity_check,no,no
+R03,access,2026-09-30,in_progress,yes,yes
+R04,portability,2026-11-25,received,no,no
+R05,rectification,2026-10-02,closed,no,no
+R06,objection,2026-10-28,in_progress,no,no

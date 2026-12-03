@@ -1,0 +1,8 @@
+id,name,owner,purpose,lawful_basis,data_categories,data_subjects,recipients,retention,transfer_country,transfer_mechanism,large_scale,monitoring,profiling,new_technology,dpia_done,processor,dpa_signed
+A01,Payroll,Finance,Pay staff and report to tax authority,legal_obligation,name;bank_account;salary,employees,tax authority;payroll provider,7 years after employment ends,,,no,no,no,no,no,Lonvaerk A/S,yes
+A02,Newsletter,Marketing,Send product news,consent,name;email,subscribers,mail platform,Until consent is withdrawn,United States,,yes,no,yes,no,no,MailFlow Inc,no
+A03,Recruitment,HR,Select candidates for open roles,legitimate_interests,name;cv;email,candidates,hiring managers,6 months after the decision,,,no,no,no,no,no,,
+A04,Staff health records,HR,Manage sick leave and adjustments,legal_obligation,name;health,employees,occupational health,5 years,,,yes,no,no,no,no,,
+A05,Website analytics,Marketing,Understand how visitors use the site,consent,ip_address;device,visitors,analytics vendor,14 months,India,scc,yes,yes,yes,no,yes,PageMetrics Ltd,yes
+A06,Customer support,Support,Answer customer questions,contract,name;email;order_history,customers,helpdesk vendor,3 years after last contact,,,no,no,no,no,no,DeskHelp ApS,yes
+A07,Door access,Facilities,Control building access,legitimate_interests,name;biometric,employees,security vendor,Indefinite,,,yes,yes,no,yes,no,,
